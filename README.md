@@ -2,7 +2,7 @@
 
 An animated contour line drawing of ocean waves, with controls for its look. Waves roll in, wrap around the land in ripples and fade out at the shore.
 
-**[Open the live app](https://gkuglen.github.io/contour-ocean/)**
+**[Open the live app](https://gkuglen.github.io/ocean-contours/)**
 
 ## Controls
 
