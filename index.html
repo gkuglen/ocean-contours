@@ -250,7 +250,7 @@ const GROUPS={
  pal:Object.entries(PAL).map(([k,p])=>[k,`<span class="sw" style="background:${p[1]};box-shadow:inset 0 0 0 4px ${p[1]},inset 0 0 0 9px ${p[2]}"></span>${p[0]}`]),
  fin:[['solid','Solid shape'],['blank','Blank paper']]
 };
-const DEF={dir:'left',hor:'normal',land:'right',ripple:6,depth:6,swell:5,lines:70,weight:1.5,speed:1,pal:'cobalt',fin:'solid'};
+const DEF={dir:'top',hor:'normal',land:'none',ripple:6,depth:6,swell:5,lines:70,weight:1.5,speed:1,pal:'cobalt',fin:'solid'};
 const RANGES=['depth','ripple','swell','lines','weight','speed'];
 const KEY='contour-ocean-v1';
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
